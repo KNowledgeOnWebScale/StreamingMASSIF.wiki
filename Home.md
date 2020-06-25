@@ -11,7 +11,7 @@ There are 6 PipeLineElements:
 * Abstraction: allows to perform DL reasoning on the incoming data. One can define DL queries in [manchester syntax](https://www.w3.org/TR/owl2-manchester-syntax/). 
 * CEP: allows to perform Complex Event Processing on Class assertions present in the data. This is done through [EPL](http://esper.espertech.com/release-7.1.0/esper-reference/html/epl_clauses.html) definitions.
 
-Each PipeLineElement should define its outputs, i.e. the PipeLineElements the output should be sent to. This forms a processing pipeline, check out the simplified API that allows to easily deploy a processing graph [here](wiki/ProcessingGraph)
+Each PipeLineElement should define its outputs, i.e. the PipeLineElements the output should be sent to. This forms a processing pipeline, check out the simplified API that allows to easily deploy a processing graph [here](wiki/Processing-Graph).
 
 ## Simple example
 
