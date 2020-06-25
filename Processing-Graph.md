@@ -85,3 +85,7 @@ Currently, the following components and their parameters are supported to be dep
 
 ### CEP
 TODO
+
+## Example:
+
+Check out the [sensor example](../../blob/master/examples/sensors/query.json) that loads a simple stream, triple by triple from file every second and prints the window to file after it reports every second.
