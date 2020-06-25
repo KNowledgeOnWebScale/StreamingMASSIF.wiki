@@ -73,6 +73,7 @@ Currently, the following components and their parameters are supported to be dep
 `{"type": "Source","impl": "KafkaSource","kafkaServer": "kafkaserver","kafkaTopic": "kafkatopic"}`: Connects to a Kafka broker and starts reading from a defined topic.
 `{"type": "Source","impl": "HTTPGetSource","url": "someurl","timeout": sometimeout}`: Calls the URL with a time out of `sometimeout`.
 `{"type": "Source","impl": "HTTPPostSource","path": "somepath","port": someport}`: Allows to HTTP Post call with data on http://massifip:someport/path
+`{"type":"Source","impl":"FileSource","fileName":"pathToFile","timeout":timeout}`: Reads a file from `pathToFile` line by line and waits `timeout` time in between lines.
 
 ### Windowing:
 `{"size": windowSize,"slide": slideSize}` : Defines a window of `windowSize` that resports results every `slideSize`.
