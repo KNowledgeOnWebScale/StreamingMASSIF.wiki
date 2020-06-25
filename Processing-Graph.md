@@ -88,4 +88,4 @@ TODO
 
 ## Example:
 
-Check out the [sensor example](../blob/master/examples/sensors/query.json) that loads a simple stream, triple by triple from file every second and prints the window to file after it reports every second.
+Check out the [sensor example](../blob/master/examples/sensors/query.json) that loads a simple stream, triple by triple from file every second and prints the content of the window to file after it reports every second. 
