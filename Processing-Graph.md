@@ -3,7 +3,7 @@
 We now allow the flexibility to define a processing graph consisting of various window, filter, abstraction or CEP components. 
 
 ## Using the API
-When running massif, you can register a new graph on HTTP://<massifip>:9000/register by doing an HTTP POST containing the configuration in a JSON Object. The components defines each component in the graph, while the configuration defines how the various components are linked. Basically `"window": ["filter"]` states that the window component will forward its results to the filter component.
+When running massif, you can register a new graph on HTTP://massifip:9000/register by doing an HTTP POST containing the configuration in a JSON Object. The components defines each component in the graph, while the configuration defines how the various components are linked. Basically `"window": ["filter"]` states that the window component will forward its results to the filter component.
 
 A complete example can be found bellow:
 
