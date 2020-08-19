@@ -3,6 +3,8 @@ Streaming MASSIF Prototypes allows to easily create RDF Stream Processing (RSP) 
 
 # Demo Use Case
 To demonstrate the features of Streaming MASSIF Prototypes we build an RSP application step-by-step that loads a traffic data stream from the [City Bench benchmark](https://github.com/CityBench/Benchmark). 
+
+
 GOAL: detect when traffic is increasing from a high traffic count to a very high traffic count.
 
 Demo step:
