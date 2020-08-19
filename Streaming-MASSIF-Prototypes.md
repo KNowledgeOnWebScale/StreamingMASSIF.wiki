@@ -15,4 +15,4 @@ Demo step:
 6. These abstractions can then be used to detect temporal patterns.
 # Demo Video
 
-[A video can be found here](https://drive.google.com/file/d/1e6EvS5dRj649q0kja5cbJaCYYDu91NC2/view?usp=sharing)
+[![Demo video](https://github.com/IBCNServices/StreamingMASSIF/blob/master/figs/StreamingMassifPrototypesDemo.png)](https://drive.google.com/file/d/1e6EvS5dRj649q0kja5cbJaCYYDu91NC2/view?usp=sharing)
