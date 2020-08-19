@@ -12,7 +12,7 @@ Demo step:
 3. Map the data to the semantic model (we will use the SSN ontology).
 4. As we are only interested in high to very high vehicle counts, we want to filter out any event that is not a vehicle count event and has a count below 10.
 5. We want to abstract the high and very high vehicle count observations.
-6. These abstractions will be used to detect temporal patterns.
+6. These abstractions can then be used to detect temporal patterns.
 # Demo Video
 
 [A video can be found here](https://drive.google.com/file/d/1e6EvS5dRj649q0kja5cbJaCYYDu91NC2/view?usp=sharing)
