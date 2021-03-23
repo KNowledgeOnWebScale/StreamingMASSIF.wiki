@@ -1,5 +1,6 @@
 # Info
 Streaming MASSIF Prototypes allows to easily create RDF Stream Processing (RSP) and Stream Reasoning (SR) applications.
+The GUI can be accessed on HTTP://localhost:90000/.
 
 # Demo Use Case
 To demonstrate the features of Streaming MASSIF Prototypes we build an RSP application step-by-step that loads a traffic data stream from the [City Bench benchmark](https://github.com/CityBench/Benchmark). We will investigate the intermediate results to verify the various processing steps.
