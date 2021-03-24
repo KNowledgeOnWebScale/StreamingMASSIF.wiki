@@ -19,3 +19,60 @@ Demo step:
 # Demo Video
 
 [![Demo video](https://github.com/IBCNServices/StreamingMASSIF/blob/master/figs/StreamingMassifPrototypesDemo.png)](https://drive.google.com/file/d/1e6EvS5dRj649q0kja5cbJaCYYDu91NC2/view?usp=sharing)
+
+# Try it yourself
+Start Streaming MASSIF and go to HTTP://localhost:90000/. You can start building your own processing graph or load the minimal configuration below by clicking the Load button on top and copy the configuration into the text window.
+
+```
+{
+   "configuration":{
+      "0":[
+         "1"
+      ],
+      "1":[
+         "2"
+      ],
+      "2":[
+         "3"
+      ],
+      "3":[
+         "4"
+      ],
+      "4":[
+         
+      ]
+   },
+   "components":{
+      "0":{
+         "type":"Source",
+         "impl":"fileSource",
+         "fileName":"examples/citybench/AarhusTrafficData182955.stream",
+         "timeout":1000
+      },
+      "1":{
+         "type":"Mapper",
+         "keepHeader":true,
+         "mapping":"@prefix xsd: <http://www.w3.org/2001/XMLSchema#>. \n@prefix : <http://massif/>. \n@prefix ssn: <http://purl.oclc.org/NET/ssnx/ssn#>. \n@prefix ct: <http://www.insight-centre.org/citytraffic#>.\n@prefix ses: <http://www.insight-centre.org/dataset/SampleEventService#>.\n@prefix mas: <http://massif.streaming/ontologies/rsplab/officerepository.owl#>. \n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>. \n@prefix owl: <http://www.w3.org/2002/07/owl#>.\nct:hasValue rdf:type owl:DatatypeProperty .\nssn:observedProperty rdf:type owl:ObjectProperty .\nssn:observedBy rdf:type owl:ObjectProperty .\nmas:hasDiscreteValue rdf:type owl:ObjectProperty .\n:?_id a ssn:Observation ; :eventTime \"?TIMESTAMP\"^^xsd:dateTime ; ct:hasValue \"?vehicleCount\"^^xsd:int; ; ssn:observedProperty ses:vehicleCount ; ssn:observedBy ses:AarhusTrafficData186979 .\nses:vehicleCount a ct:CongestionLevel. "
+      },
+      "2":{
+         "type":"window",
+         "size":10,
+         "slide":1
+      },
+      "3":{
+         "type":"Filter",
+         "impl":"jena",
+         "ontology":"",
+         "queries":[
+            "PREFIX ct: <http://www.insight-centre.org/citytraffic#>\n\nSelect (AVG(?val) AS ?avg) WHERE{\n ?obs ct:hasValue ?val \n}"
+         ]
+      },
+      "4":{
+         "type":"Sink",
+         "impl":"httpGetSinkCombined",
+         "path":"5",
+         "config":""
+      }
+   }
+}
+```
